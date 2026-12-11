@@ -65,7 +65,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to code control structures, along with figuring out the logic behind if-then-else, for, and while looping statements, and how they trigger conditions during the programming stages.
 - **What was hard, and what helped:** The activity that I was struggling with was the **Looping Statements** code - more specifically, the **Savings Goals** and **E-Wallet Program** activities and what really helped me solve this problem was to completely backtrack to the past lessons and relearn them slowly so I could fully understand.
-- **My best program here:** [link to the file](02-Control-Structures)
+- **My best program here:** [E-Wallet Program](<02-Control-Structures/Looping Statements (For, While, Do While)/E-Wallet Program.java>)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how longer code can be read concisely and typed quickly by using different methods and arrays to create a well-functioning program.
