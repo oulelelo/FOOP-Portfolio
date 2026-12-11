@@ -75,7 +75,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 4: Classes and Objects
 - **What I learned:** I have learned that we can create Java code in an orderly manner, which creates two separate files that can be interconnected with one another using classes and objects to create an equilibrium. 
 - **What was hard, and what helped:** The only activity that made it hard for me was the **School Coop Item **,** but it helped when I needed to ask for assistance from others while backtracking on how this lesson works and how it is applied.
-- **My best program here:** [School Coop Item](<04-Classes-and-Objects/School Coop Item/COOPItem.java>)
+- **My best program here:** [School Coop Item](<04-Classes-and-Objects/School Coop Item>)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned the importance of inheritance, which creates an identification of a relationship between classes and objects, which helps with properly organizing a whole Java code altogether. 
@@ -88,9 +88,9 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Did Pre-CS Help me Choose my College Course? | FINAL THOUGHTS
 
-  Taking Pre-CS made me truly question my life decisions: Should I not be in this course at all? Would I still be eligible to withdraw from this course? Would I still pursue the goals that I set for my future despite my constant failures? The answer is yes: It did make me realize that I shouldn't pursue something purely out of convenience, but out of my passion. In the first few months, I dreaded having chosen this path, not knowing what to expect, and now I fully recognize that coding is not something I am confident in. Yes, I admit to asking for other sources and assistance to code through all of it; I feel guilty toward people who actually took the time and effort to manage all through the lessons and coding sessions.
+  Taking Pre-CS made me truly question my life decisions: Should I not be in this course at all? Would I still be eligible to withdraw from this course? Would I still pursue the goals that I set for my future despite my constant failures? The answer is yes: It did make me realize that I shouldn't pursue something purely out of convenience, but out of my passion. In the first few months, I dreaded having chosen this path, not knowing what to expect, and now I fully recognize that I am not confident in coding. Yes, I admit to asking for other sources and assistance to code through all of it; I feel guilty toward people who actually took the time and effort to manage all through the lessons and coding sessions.
 
-  It truly made me humble about how coding works in the real world. It's a tedious task, but it creates a social impact in our society. While I do face the consequences of my actions, I am also proud of myself for taking the initiative to take on Pre-CS. It also made me reflect on how it would affect my future, and from there, it helped me find a suitable course to take so I could actually share my passion with others who share my interests. 
+  It truly made me humble about how coding works in the real world. It's a tedious task, but it creates a social impact in our society. While I face the consequences of my actions, I am also proud of myself for taking the initiative to pursue Pre-CS. It also made me reflect on how it would affect my future, and from there, it helped me find a suitable course to take so I could actually share my passion with others who share my interests. 
 
   I would like to thank my moderators, my classmates, and the friends I have met and made along the way; without their guidance, I would not have stayed strong enough to complete my final years in college. 
 
