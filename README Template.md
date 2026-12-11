@@ -80,7 +80,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 5: Inheritance
 - **What I learned:** I learned the importance of inheritance, which creates an identification of a relationship between classes and objects, which helps with properly organizing a whole Java code altogether. 
 - **What was hard, and what helped:** Still the same as topic four, only this time it does tackle inheritance, which needs more than just two files to connect. Despite that, I do admit to asking others for help, which allowed me to understand how it is logically explained through its lines of code. 
-- **My best program here:** [School Coop Item (Inheritance)](<05-Inheritance>)
+- **My best program here:** [School Coop Item (Inheritance)](<05-Inheritance/School Coop Item (Inheritance)>)
 
 ---
 
