@@ -70,7 +70,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how longer code can be read concisely and typed quickly by using different methods and arrays to create a well-functioning program.
 - **What was hard, and what helped:** While I do think that there's not much of a problem in figuring out this lesson, I still do have a hard time writing the code down - more specifically in the **Hands-On** activity. I managed to work it out completely by recalling the lessons and following them step by step as much as possible.
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **My best program here:** [Grade Classification](<03-Methods-and-Arrays/Grade Classfication.java>)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I have learned that we can create Java code in an orderly manner, which creates two separate files that can be interconnected with one another using classes and objects to create an equilibrium. 
