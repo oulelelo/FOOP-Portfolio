@@ -37,19 +37,19 @@ Hi! I'm **Louisse**. I am currently a Pre-CS student at Ateneo de Davao - Senior
 
 ## My Journey in Pre-CS
 
-### Before and after
+### Before and After | EXPECTATIONS
 
   Before choosing the pathway, I thought programming was an interesting concept, particularly how it works and how it affects society psychologically. My first big interest in pursuing this course came from watching certain media and series - more specifically, watching "Black Mirror." For context, it shows how technology can have a larger impact on society, including resources and relationships, and psychologically creates a rift between morality and obsession. Since then, it has made me pursue this course, and I am confident in my chosen course.
 
   And my biggest regret was not thinking twice about what I actually want to pursue. Afterward, my thoughts about programming made my life challenging. While learning new code and concepts has required me to figure out their internal logic, doing this hands-on is both tedious and stressful, especially under time pressure when there's no room for error in the actual job. But it helped me step outside my comfort zone in a way that I began to appreciate the use of technology around us.
 
-### The program I'm proudest of
+### The Program that I Am Most Proud Of | SIMPLE STEPS
 
   The program I am most proud of in my term sessions is the very first activity, **Hello, World!**. It reminds me of the moments when I coded back in my junior years as an academic requirement. I would learn HTML, CSS, and basic Java to create my own website. Since then, those moments have stuck with me, which brings out my creativity and logical thinking in coding. Seeing that program made me mark my first journey to take the lessons in my pathway, and it also became the catalyst for opening up to my weaknesses. Nevertheless, I had fun doing those activities, and it gave me a wonderful experience to see the final results.
 
-### The program that almost made me give up
+### The Program that Almost Made Me Give Up | MISTAKES
 
-  The program that gave me the most challenging time, to the point where I almost gave up, was the following programming activity after the **"Hello, World!** activity. This may come across as an exaggeration, but it was one of the reasons I consider coding one of my weaknesses. There are times when I would stress out about how the code works, how it integrates with other activities that follow, and evaluating them for the answers. It creates a rift in me, but I am an ambitious person. Challenges arise at any time, and I recovered from most of them with the assistance of my classmates and teachers while studying its in-depth logic.
+  The program that gave me the most challenging time, to the point where I almost gave up, was the following programming activity after the **"Hello, World!** activity. This may come across as an exaggeration, but it was one of the reasons I consider coding one of my weaknesses. There are times when I would stress out about how the code works, how it integrates with other activities that follow, and evaluating them for the answers. It creates a rift in me, but I am an ambitious person. Challenges arise at any time, and I recovered from most of them with the assistance of my classmates and teachers while studying its in-depth logic and creative coding process. 
 
 ---
 
@@ -58,13 +58,13 @@ Hi! I'm **Louisse**. I am currently a Pre-CS student at Ateneo de Davao - Senior
 Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
-- **What I learned:** 
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I have learned the simple basic on how to start on Java. It not only made me recollect my previous sessions in coding, but also made me engaged to figure out its process and results through logical explanation.
+- **What was hard, and what helped:** What was hard is the actual implementation of writing down these codes, especially when integrating all of them in one. A few tasks that I can describe this moment are **BMI Check (Easy), Org Shirt Order (Medium), and Samal Day Trip Budget (Hard)**. What helped me out was that I took the initiative of trial and error in order to get the exact results.
 - **My best program here:** [link to the file](01-Java-Basics)
 
 ### Topic 2: Control Structures
-- **What I learned:** 
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I have learned how to code in the control structures, along with figuring out the logic behind if-then-else, for and while looping statements, and how it triggers conditions during the programming stages.
+- **What was hard, and what helped:** The activity that I was struggling on was the **Looping Structure** codes - more specifically activities **
 - **My best program here:** [link to the file](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
