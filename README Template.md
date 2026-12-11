@@ -60,7 +60,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basic steps on how to start with Java. It not only made me recall my previous coding sessions but also engaged me in figuring out the process and results through logical reasoning.
 - **What was hard, and what helped:** What was hard was the actual implementation of writing down this code, especially when integrating all of it into one. A few tasks that I can describe this moment with are **BMI Check (Easy), Org Shirt Order (Medium), and Samal Day Trip Budget (Hard)**. What helped me was taking the initiative to use trial and error to achieve the exact results.
-- **My best program here:** [01-Java-Basics/Hello World](01-Java-Basics)
+- **My best program here:** [01-Java-Basics/Hello World.java](01-Java-Basics)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to code control structures, along with figuring out the logic behind if-then-else, for, and while looping statements, and how they trigger conditions during the programming stages.
